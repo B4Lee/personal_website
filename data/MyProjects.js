@@ -1,16 +1,37 @@
 import Tontonanku from "../assets/img/tontonanku.png"
 import MovieFinder from "../assets/img/MovieFinder.png"
-import AIRITSTORE from "../assets/img/airitstore.png"
+
 import MyAnimeList from "../assets/img/myanimelist-clone.png"
+
+//
+import cert1 from "../assets/img/cert1.jpg"
+import cert2 from "../assets/img/cert2.png"
+import cert3 from "../assets/img/cert3.png"
+
+
+export const cert = [
+    {
+        img: cert1,
+        description: 'Simple CRUD for track your watch-list, so you can remember the latest episode!',
+    },
+    {
+        img: cert2,
+        description: 'An API Connected Website - API Provided by The Movie Database | Made for learning Fetch API using Vue.js and Axios',
+    },
+    {
+        img: cert3,
+        description: 'An API Connected Website - API Provided by Jikan.moe | Made For Learning Vue.js Composable API and Supabase Authentication',
+    },
+]
 
 export const projects = [
     {
-        img: require("assets/img/kramatmotor.png"),
-        title: 'kramatmotor.com',
-        path: 'https://kramatmotor.com',
-        source: 'https://kramatmotor.com',
-        description: 'Company Profiles for PT Kramat Motor',
-        stack: ["HTML", "CSS", "JAVASCRIPT", "BOOTSTRAP"],
+        img: require("assets/img/valueconsult.png"),
+        title: 'valueconsulttraining.com',
+        path: 'https://valueconsulttraining.com',
+        source: 'https://valueconsulttraining.com',
+        description: 'Training & HR Development Directory for Value Consult',
+        stack: ["HTML", "CSS", "JAVASCRIPT"],
     },
     {
         img: require("assets/img/tokorackserver.png"),
@@ -21,20 +42,28 @@ export const projects = [
         stack: ['WORDPRESS', 'PHP', 'BOOTSTRAP', 'WOOCOMMERCE'],
     },
     {
-        img: require("assets/img/airitservice.png"),
-        title: 'airitservice.web.id',
-        path: 'https://airitservice.web.id/',
-        source: 'https://airitservice.web.id/',
-        description: 'Landing page for AIR IT Service',
-        stack: ["HTML", "CSS", "JAVASCRIPT", "BOOTSTRAP"],
+        img: require("assets/img/mobiletech.png"),
+        title: 'mobiletech.id',
+        path: 'https://mobiletech.id',
+        source: 'https://mobiletech.id',
+        description: 'Company Website for Mobile Tech - Automotive Technology & Accessories',
+        stack: ["HTML", "CSS", "JAVASCRIPT"],
     },
     {
-        img: AIRITSTORE,
-        title: 'AIR IT STORE',
-        path: 'https://store.airitservice.web.id/',
-        source: 'https://github.com/airitservice/store.airit-service.com',
-        description: 'Ecommerce Website selling Computer & Laptop Accessories built with Jamstack',
-        stack: ["React.js", "Gatsby.js", "Contentful", "Netlify Forms"],
+        img: require("assets/img/jkrecords.png"),
+        title: 'jkrecords.co.id',
+        path: 'https://jkrecords.co.id/layout/music.php?page_msc=msc',
+        source: 'https://jkrecords.co.id/layout/music.php?page_msc=msc',
+        description: 'Music Page for JK Records - New Releases & Artist Line Up',
+        stack: ["HTML", "CSS", "JAVASCRIPT"],
+    },
+    {
+        img: require("assets/img/kramatmotor.png"),
+        title: 'kramatmotor.com',
+        path: 'https://kramatmotor.com',
+        source: 'https://kramatmotor.com',
+        description: 'Company Profiles for PT Kramat Motor',
+        stack: ["HTML", "CSS", "JAVASCRIPT", "BOOTSTRAP"],
     },
 ]
 export const portfolio = [
